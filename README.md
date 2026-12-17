@@ -17,3 +17,9 @@ python3 sim.py
 ## More
 
 [Two Clocks Late on Substack](https://twoclockslate.substack.com)
+
+## How to submit your solution
+
+Open an issue on this repo with your derivation or code, or post in the comments on the Substack problem post: https://twoclockslate.substack.com/p/problem-1-the-informed-flow-game
+
+Best approaches get featured in the solution post.
